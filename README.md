@@ -25,7 +25,7 @@ your-project/
 
 - Python 3 + `requests`, `beautifulsoup4`, `lxml`
 - Playwright MCP 서버 (첨부파일은 브라우저 자동화로만 받을 수 있음)
-- Zotero MCP 서버 (로컬 Zotero 데스크톱 앱 실행 중)
+- [Zotero MCP](https://github.com/cookjohn/zotero-mcp) 서버 (로컬 Zotero 데스크톱 앱 실행 중)
 - 등록 대상 Zotero 컬렉션을 미리 생성
 
 ## 사용법
